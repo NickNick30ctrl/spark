@@ -1,4 +1,4 @@
-const CACHE_NAME = 'spark-offline-v1';
+const CACHE_NAME = 'spark-offline-v2';
 const FILES_TO_CACHE = ['./', './index.html', './icon.png'];
 
 self.addEventListener('install', (e) => {
